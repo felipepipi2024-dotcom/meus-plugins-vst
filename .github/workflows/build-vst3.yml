@@ -16,7 +16,7 @@ jobs:
       matrix:
         include:
           - name: Windows x64
-            os: windows-latest
+            os: windows-2022
             preset: windows-vs2022
             build_preset: windows-release
             artifact: windows-vst3
